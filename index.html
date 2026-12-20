@@ -27,7 +27,7 @@
     <nav aria-label="Main">
       <a class="brand" href="#top"><img src="mark.svg" alt="" width="36" height="36">Sakthivel R.</a>
       <div class="menu">
-        <a href="#projects">Work</a><a href="#experience">Experience</a><a href="Sakthivel-Ravichandran.pdf">Résumé <small>↗</small></a>
+        <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="Sakthivel-Ravichandran.pdf">Résumé <small>↗</small></a>
       </div>
       <a class="outline" href="#contact">Get in touch <span>↗</span></a>
     </nav>
@@ -41,7 +41,7 @@
         <p class="pitch">I build data pipelines, check why reports disagree and automate daily reporting. At Knitworks, I cut a two-hour reporting task to 30 minutes.</p>
         <div class="actions">
           <a class="btn" href="https://www.linkedin.com/in/sakthivel-ravichandran/">Connect on LinkedIn <span>↗</span></a>
-          <a class="inline" href="#projects">See my work <span>↓</span></a>
+          <a class="inline" href="#projects">View 5 projects <span>↓</span></a>
         </div>
       </section>
       <section id="demo" aria-labelledby="demo-title" class="panel">
@@ -77,8 +77,68 @@
       </div>
     </div>
     <section class="wrap segment" id="projects" aria-labelledby="projects-title">
-      <p class="eyebrow">Selected work</p>
-      <h2 id="projects-title">Reporting and data engineering</h2>
+      <p class="eyebrow">Independent work</p>
+      <h2 id="projects-title">Projects</h2>
+      <div id="project-grid">
+        <article id="hospital">
+          <p class="eyebrow">01 / Azure · Databricks · Power BI</p>
+          <h3>Hospital patient flow</h3>
+          <p>Which departments have the longest waits? I streamed simulated visits through Azure Event Hubs and built a Power BI report using visit, patient and department tables from Databricks.</p>
+          <div class="actions">
+            <a class="inline" href="https://github.com/Sakthi1030/hospital-patient-flow-analytics/blob/main/powerbi/Hospital_Dashboard.pbix">Power BI report (.pbix) ↗</a>
+            <a class="inline" href="https://github.com/Sakthi1030/hospital-patient-flow-analytics">Pipeline and SQL ↗</a>
+          </div>
+        </article>
+        <article id="github-repos">
+          <p id="opensource" class="eyebrow">02 / Databricks · PySpark · Delta Lake</p>
+          <h3>NSE News Radar</h3>
+          <p>A daily pipeline checks market news and price data before publishing a dashboard. A Databricks job compares past signals with subsequent price movements.</p>
+          <div class="actions">
+            <a class="inline" href="https://databricks-stock-market-lakehouse.vercel.app/">Live dashboard ↗</a>
+            <a class="inline" href="https://github.com/Sakthi1030/databricks-stock-market-lakehouse">Source code ↗</a>
+          </div>
+        </article>
+        <article id="streaming">
+          <p class="eyebrow">03 / AWS · Airflow · Snowflake</p>
+          <h3>Streaming sales analytics</h3>
+          <p>I streamed simulated transactions into Kinesis and used Airflow to move them through S3 into Snowflake. SQL views show hourly sales patterns, daily totals and monthly trends.</p>
+          <div class="actions">
+            <a class="inline" href="https://github.com/Sakthi1030/Enterprise-streaming-pipeline-using-AWS">Pipeline code ↗</a>
+            <a class="inline" href="https://github.com/Sakthi1030/Enterprise-streaming-pipeline-using-AWS/blob/master/phase_4_snowflake/sql/views.sql">SQL views ↗</a>
+          </div>
+        </article>
+        <article id="crm">
+          <p class="eyebrow">04 / PostgreSQL · Node.js · React</p>
+          <h3>Sales CRM dashboard</h3>
+          <p>I built a dashboard for following deals from first contact to close. Sample data shows how leads convert, how revenue changes over time and which sales stages have the most activity.</p>
+          <div class="actions">
+            <a class="inline" href="https://github.com/Sakthi1030/Sales-crm">CRM source code ↗</a>
+            <a class="inline" href="https://github.com/Sakthi1030/Sales-crm/blob/main/database/schema.sql">Database schema ↗</a>
+          </div>
+        </article>
+      </div>
+      <article id="dairy" class="case">
+        <div>
+          <p class="eyebrow">05 / SQL · Simulated data</p>
+          <h3>Dairy farm analytics</h3>
+          <p>I built this example for German dairy farms. The herd register covers 200 cows for seven days. The feed export stops on Saturday. The six recorded days total 54,000 kg of fresh feed.</p>
+          <p>The SQL example matches herd and feed records by date and group. It reports the six-day figure and leaves the weekly result blank until Sunday arrives.</p>
+          <div class="actions">
+            <a class="inline" href="#demo">Try the demo ↑</a>
+            <a class="inline" href="https://github.com/Sakthi1030/Portfolio/blob/main/feed-check.sql">View SQL ↗</a>
+            <a class="inline" href="Milchvieh-Datencheck.pdf" lang="de" hreflang="de">Datencheck (PDF) ↗</a>
+          </div>
+        </div>
+        <dl class="math">
+          <div><dt>Counting Sunday as zero</dt><dd>54,000 ÷ (200 × 7) = <b>38.6 kg</b></dd></div>
+          <div><dt>Using only matched days</dt><dd>54,000 ÷ (200 × 6) = <b>45.0 kg</b></dd></div>
+          <div><dt>Full week</dt><dd>Waiting for Sunday’s feed record</dd></div>
+        </dl>
+      </article>
+    </section>
+    <section id="work" class="wrap segment" aria-labelledby="work-title">
+      <p class="eyebrow">Professional work · Knitworks</p>
+      <h2 id="work-title">Reporting and data engineering</h2>
       <div class="work">
         <article>
           <div class="figure">
@@ -101,33 +161,6 @@
           <p>I’m migrating Power BI Import models to Direct Lake so finance teams can compare budgets, forecasts and actuals using a Fabric Lakehouse.</p>
           <p>I reconcile totals with the original reports and trace discrepancies to missing files, type mismatches or Power Query steps.</p>
         </article>
-      </div>
-      <article id="dairy" class="case">
-        <div>
-          <p class="eyebrow">Independent demo · Simulated data</p>
-          <h3>Why one missing file matters</h3>
-          <p>I built this example for German dairy farms. The herd register covers 200 cows for seven days. The feed export stops on Saturday. The six recorded days total 54,000 kg of fresh feed.</p>
-          <p>The SQL example matches herd and feed records by date and group. It reports the six-day figure and leaves the weekly result blank until Sunday arrives.</p>
-          <div class="actions">
-            <a class="inline" href="#demo">Try the demo ↑</a>
-            <a class="inline" href="https://github.com/Sakthi1030/Portfolio/blob/main/feed-check.sql">View SQL ↗</a>
-            <a class="inline" href="Milchvieh-Datencheck.pdf" lang="de" hreflang="de">Datencheck (PDF) ↗</a>
-          </div>
-        </div>
-        <dl class="math">
-          <div><dt>Counting Sunday as zero</dt><dd>54,000 ÷ (200 × 7) = <b>38.6 kg</b></dd></div>
-          <div><dt>Using only matched days</dt><dd>54,000 ÷ (200 × 6) = <b>45.0 kg</b></dd></div>
-          <div><dt>Full week</dt><dd>Waiting for Sunday’s feed record</dd></div>
-        </dl>
-      </article>
-      <div id="github-repos" class="repo">
-        <div id="opensource"><p class="eyebrow">Personal project · Databricks</p><h3>NSE News Radar</h3>
-          <p>A daily pipeline that collects market news and price data, checks the inputs and publishes a dashboard. A PySpark job in Databricks tracks past results in Delta tables.</p>
-        </div>
-        <div class="actions">
-          <a class="inline" href="https://databricks-stock-market-lakehouse.vercel.app/">Live dashboard ↗</a>
-          <a class="inline" href="https://github.com/Sakthi1030/databricks-stock-market-lakehouse">Source code ↗</a>
-        </div>
       </div>
     </section>
     <div class="band">
