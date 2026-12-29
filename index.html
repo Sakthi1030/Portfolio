@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f9f4">
   <title>Sakthivel Ravichandran | Microsoft Fabric Data Engineer &amp; Power BI Analyst</title>
-  <meta name="description" content="Fabric pipelines, Power BI reports and data quality checks by Sakthivel Ravichandran. Try a dairy reporting demo, read case studies and discuss remote freelance work.">
+  <meta name="description" content="Fabric pipelines, Power BI reports and data quality checks by Sakthivel Ravichandran. Explore Farmview in English or German and get in touch about freelance work.">
   <link rel="canonical" href="https://myportfolio2026apr.netlify.app/">
   <meta property="og:title" content="Sakthivel Ravichandran | Microsoft Fabric &amp; Power BI">
   <meta property="og:description" content="Try a dairy data quality demo and see how I cut a daily reporting cycle from two hours to 30 minutes.">
@@ -41,7 +41,7 @@
         <p class="pitch">I build data pipelines, check why reports disagree and automate daily reporting. At Knitworks, I cut a two-hour reporting task to 30 minutes.</p>
         <div class="actions">
           <a class="btn" href="https://www.linkedin.com/in/sakthivel-ravichandran/">Connect on LinkedIn <span>↗</span></a>
-          <a class="inline" href="#projects">View 5 projects <span>↓</span></a>
+          <a class="inline" href="#projects">View 6 projects <span>↓</span></a>
         </div>
       </section>
       <section id="demo" aria-labelledby="demo-title" class="panel">
@@ -79,9 +79,24 @@
     <section class="wrap segment" id="projects" aria-labelledby="projects-title">
       <p class="eyebrow">Independent work</p>
       <h2 id="projects-title">Projects</h2>
+      <article id="farmview" class="case">
+        <div>
+          <p class="eyebrow">01 / React · TypeScript · Apache ECharts</p>
+          <h3>Farmview · Interactive dairy dashboard</h3>
+          <p>Which group produced more milk per cow? I built an animated farm map that lets you compare groups, open an individual cow’s milk history and check feed stocks. Explore 90 days of simulated records in English or German.</p>
+          <div class="actions">
+            <a class="inline" href="https://farmview-sakthi.netlify.app/?lang=en" hreflang="en">Explore Farmview ↗</a>
+            <a class="inline" href="https://farmview-sakthi.netlify.app/" lang="de" hreflang="de">Demo auf Deutsch ↗</a>
+            <a class="inline" href="farmview.mp4" target="_blank" rel="noopener">Watch the 27-second demo ↗</a>
+          </div>
+        </div>
+        <a class="farm-preview" href="https://farmview-sakthi.netlify.app/?lang=en">
+          <img src="farmview.png" loading="lazy" width="1410" height="895" alt="Open Farmview to explore the animated farm map, herd statistics and activity feed">
+        </a>
+      </article>
       <div id="project-grid">
         <article id="hospital">
-          <p class="eyebrow">01 / Azure · Databricks · Power BI</p>
+          <p class="eyebrow">02 / Azure · Databricks · Power BI</p>
           <h3>Hospital patient flow</h3>
           <p>Which departments have the longest waits? I streamed simulated visits through Azure Event Hubs and built a Power BI report using visit, patient and department tables from Databricks.</p>
           <div class="actions">
@@ -90,7 +105,7 @@
           </div>
         </article>
         <article id="github-repos">
-          <p id="opensource" class="eyebrow">02 / Databricks · PySpark · Delta Lake</p>
+          <p id="opensource" class="eyebrow">03 / Databricks · PySpark · Delta Lake</p>
           <h3>NSE News Radar</h3>
           <p>A daily pipeline checks market news and price data before publishing a dashboard. A Databricks job compares past signals with subsequent price movements.</p>
           <div class="actions">
@@ -99,7 +114,7 @@
           </div>
         </article>
         <article id="streaming">
-          <p class="eyebrow">03 / AWS · Airflow · Snowflake</p>
+          <p class="eyebrow">04 / AWS · Airflow · Snowflake</p>
           <h3>Streaming sales analytics</h3>
           <p>I streamed simulated transactions into Kinesis and used Airflow to move them through S3 into Snowflake. SQL views show hourly sales patterns, daily totals and monthly trends.</p>
           <div class="actions">
@@ -108,7 +123,7 @@
           </div>
         </article>
         <article id="crm">
-          <p class="eyebrow">04 / PostgreSQL · Node.js · React</p>
+          <p class="eyebrow">05 / PostgreSQL · Node.js · React</p>
           <h3>Sales CRM dashboard</h3>
           <p>I built a dashboard for following deals from first contact to close. Sample data shows how leads convert, how revenue changes over time and which sales stages have the most activity.</p>
           <div class="actions">
@@ -119,7 +134,7 @@
       </div>
       <article id="dairy" class="case">
         <div>
-          <p class="eyebrow">05 / SQL · Simulated data</p>
+          <p class="eyebrow">06 / SQL · Simulated data</p>
           <h3>Dairy farm analytics</h3>
           <p>I built this example for German dairy farms. The herd register covers 200 cows for seven days. The feed export stops on Saturday. The six recorded days total 54,000 kg of fresh feed.</p>
           <p>The SQL example matches herd and feed records by date and group. It reports the six-day figure and leaves the weekly result blank until Sunday arrives.</p>

@@ -162,3 +162,8 @@ footer.segment h2{margin-bottom:18px}
 @media(max-width:900px){
   #project-grid{grid-template-columns:1fr;gap:16px;margin-bottom:32px}
 }
+
+#farmview{grid-template-columns:1fr 1.16fr;gap:5%;padding-bottom:12px}
+.farm-preview img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--rule);box-shadow:0 10px 24px #112f2b12}
+.farm-preview:hover img{border-color:var(--green)}
+@media(max-width:900px){#farmview{grid-template-columns:1fr;gap:24px}}
